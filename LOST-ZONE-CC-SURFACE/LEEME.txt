@@ -1,0 +1,18 @@
+LOST ZONE CC — SURFACE — HTML, CSS Y JAVASCRIPT
+
+Extrae TODO el ZIP y abre index.html con doble clic o Live Server en VS Code.
+No necesitas Node, npm, React ni instalar dependencias.
+
+Páginas: index.html, productos.html, destacado.html, quienes-somos.html.
+Estilos: styles.css. Interacciones: app.js.
+Conserva assets/ y fonts/ junto a los HTML.
+
+La referencia Figma tiene 1440 px de ancho y páginas con scroll vertical:
+no se recorta el contenido a una altura de 960 px. El diseño se adapta también
+a un viewport vertical de 960 px de ancho por 1440 px de alto.
+
+Tipografías: Lilita One para títulos; Instrument Sans para textos y acciones.
+Las fuentes y las imágenes están incluidas localmente.
+La navegación reproduce las direcciones Push del prototipo (300 ms).
+El carrito es local, sin servidor, precios inventados ni pagos reales.
+Los enlaces externos requieren conexión a Internet.

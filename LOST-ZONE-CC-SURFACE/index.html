@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LOST ZONE CC — versión Surface. Singles y accesorios Pokémon TCG.">
+  <title>Inicio | LOST ZONE CC Surface</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site"><header class="site-header" aria-label="Cabecera y navegación">
+    <a class="brand gradient-title" href="https://www.instagram.com/lost_zone_cc/" target="_blank" rel="noreferrer">LOST ZONE CC</a>
+    <nav aria-label="Navegación principal"><a href="index.html" aria-current="page">VOLVER AL INICIO</a><a href="productos.html">PRODUCTOS</a><a href="destacado.html">DESTACADO</a><a href="quienes-somos.html">QUIENES SOMOS</a>
+    <button class="cart-button" type="button" aria-expanded="false" aria-controls="cart-preview">CARRITO<span class="cart-count"></span></button>
+    </nav>
+  </header><main class="home-page gradient-page">
+  <section class="hero-copy" aria-labelledby="hero-title">
+    <h1 class="gradient-title" id="hero-title">Tu Proxima pieza Unica</h1>
+    <p>Un espacio para quienes encuentran algo especial en cada carta.<br>
+    Explora, colecciona y descubre nuevas piezas para tu colección<br>Pokémon TCG.</p>
+  </section>
+  <figure class="hero-image" aria-label="Banner de Pokémon">
+    <img src="assets/3d975.png" alt="Colección de Pokémon bajo un cielo azul">
+  </figure>
+  <section class="promotions" aria-labelledby="promotions-title">
+    <h2 class="gradient-title" id="promotions-title">Promociones y más</h2>
+    <div class="promo-grid"><article class="promo-card">
+        <div class="promo-image anniversary"><img src="assets/f4883.png" alt="SLEEEVES 30 ANIVERSARIO"></div>
+        <h3>SLEEEVES 30 ANIVERSARIO</h3><p>PRECIO OFERTA: $5.000</p>
+      </article><article class="promo-card">
+        <div class="promo-image "><img src="assets/b8e59.png" alt="SLEEVES ASCENDED HEROES"></div>
+        <h3>SLEEVES ASCENDED HEROES</h3><p>PRECIO: $7.000</p>
+      </article><article class="promo-card">
+        <div class="promo-image "><img src="assets/2071d.png" alt="SLEEVES PERFECT ORDER"></div>
+        <h3>SLEEVES PERFECT ORDER</h3><p>PRECIO: $6.000</p>
+      </article>
+    </div>
+  </section>
+</main><footer class="pagination" aria-label="Navegación entre páginas">
+    <button type="button" disabled>volver</button>
+    <a class="next" href="productos.html" data-direction="left">siguiente</a>
+  </footer></div>
+  <aside id="cart-preview" class="cart-preview" aria-label="Carrito de demostración" hidden>
+    <h2>Tu carrito</h2><p id="cart-summary"></p>
+    <p>Demostración guardada en este navegador. Sin pedidos ni pagos reales.</p>
+    <button type="button" id="clear-cart">Vaciar carrito</button>
+    <button type="button" id="close-cart">Cerrar</button>
+  </aside>
+  <p class="sr-only" id="status" role="status"></p>
+</body>
+</html>

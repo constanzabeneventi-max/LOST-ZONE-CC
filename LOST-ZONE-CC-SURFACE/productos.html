@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LOST ZONE CC — versión Surface. Singles y accesorios Pokémon TCG.">
+  <title>Productos | LOST ZONE CC Surface</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="site"><header class="site-header" aria-label="Cabecera y navegación">
+    <a class="brand gradient-title" href="https://www.instagram.com/lost_zone_cc/" target="_blank" rel="noreferrer">LOST ZONE CC</a>
+    <nav aria-label="Navegación principal"><a href="index.html">VOLVER AL INICIO</a><a href="productos.html" aria-current="page">PRODUCTOS</a><a href="destacado.html">DESTACADO</a><a href="quienes-somos.html">QUIENES SOMOS</a>
+    <button class="cart-button" type="button" aria-expanded="false" aria-controls="cart-preview">CARRITO<span class="cart-count"></span></button>
+    </nav>
+  </header><main class="products-page gradient-page">
+  <h1 class="gradient-title">Productos</h1>
+  <section class="catalogue" aria-label="Catálogo de cartas Pokémon">
+    <figure><a href="destacado.html" aria-label="Ver detalle de Mega Rayquaza ex">
+        <img src="assets/168a9.png" alt="Mega Rayquaza ex"></a>
+      </figure><figure>
+        <img src="assets/433c6.png" alt="Mega Chandelure ex">
+      </figure><figure>
+        <img src="assets/94c15.png" alt="Silvally">
+      </figure><figure>
+        <img src="assets/09877.png" alt="Talonflame ex">
+      </figure><figure>
+        <img src="assets/b01b7.png" alt="Sylveon ex">
+      </figure>
+  </section>
+</main><footer class="pagination" aria-label="Navegación entre páginas">
+    <a class="back" href="index.html" data-direction="right">volver</a>
+    <button class="next" type="button" disabled>siguiente</button>
+  </footer></div>
+  <aside id="cart-preview" class="cart-preview" aria-label="Carrito de demostración" hidden>
+    <h2>Tu carrito</h2><p id="cart-summary"></p>
+    <p>Demostración guardada en este navegador. Sin pedidos ni pagos reales.</p>
+    <button type="button" id="clear-cart">Vaciar carrito</button>
+    <button type="button" id="close-cart">Cerrar</button>
+  </aside>
+  <p class="sr-only" id="status" role="status"></p>
+</body>
+</html>
