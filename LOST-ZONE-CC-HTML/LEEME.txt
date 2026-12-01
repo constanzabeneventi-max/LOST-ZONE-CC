@@ -1,0 +1,23 @@
+LOST ZONE CC — páginas HTML independientes
+
+Abre esta carpeta en VS Code y abre index.html con Live Server.
+También funciona abriendo index.html directamente, sin instalar dependencias.
+
+Páginas: index.html, productos.html, destacado.html, quienes-somos.html.
+Todas enlazan a style.css, la única hoja de estilos global.
+app.js controla la cantidad y el carrito local, no la navegación.
+Conserva assets/ y fonts/ junto a los HTML.
+
+Para depurar manualmente en VS Code:
+1. Activa Live Server sobre index.html.
+2. Abre la URL local en Chrome o Edge y usa Inspeccionar.
+3. En las herramientas de diseño revisa las superposiciones Grid y Flexbox.
+4. Prueba anchos de 375, 800, 1024, 1280 y 1920 px.
+5. Edita las media queries al final de style.css.
+6. Comprueba los enlaces de la cabecera desde las cuatro páginas.
+
+El carrito se guarda únicamente en este navegador cuando localStorage está
+disponible. No procesa pagos ni crea pedidos.
+El diseño no aporta precios de las 12 cartas: no se inventan importes,
+y el orden por precio se muestra deshabilitado con una explicación.
+La adaptación móvil es una propuesta responsive; el archivo recibido es de escritorio.
